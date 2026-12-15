@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Phone_Format</fullName>
+    <active>true</active>
+    <description>Phone must be 10 digits without spaces and symbols</description>
+    <errorConditionFormula>AND(
+    IsPersonAccount,
+    NOT(ISBLANK(Phone)),
+    NOT(REGEX(Phone, &quot;^[0-9]{10}$&quot;))
+)</errorConditionFormula>
+    <errorDisplayField>Phone</errorDisplayField>
+    <errorMessage>Enter the phone number as 10 digits without spaces, brackets or country code, for example 0674829153</errorMessage>
+</ValidationRule>
