@@ -1,5 +1,5 @@
 @isTest
-private class AccountDescriptionShortTest {
+private class AccountTriggerHandlerTest {
     @isTest
     static void longDescriptionIsTruncatedInsert() {
         Account acc = new Account(Name = 'Test', Description = 'a'.repeat(150));
