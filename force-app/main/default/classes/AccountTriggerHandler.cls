@@ -1,5 +1,5 @@
-public with sharing class AccountDescriptionShort {
-    public static void getDescriptionShort(Boolean isInsert, List<Account> accounts, Map<Id, Account> oldMap) {
+public with sharing class AccountTriggerHandler {
+    public static void makeDescriptionShort(Boolean isInsert, List<Account> accounts, Map<Id, Account> oldMap) {
         for (Account acc : accounts) {
             if (isInsert || acc.Description != oldMap.get(acc.Id).Description) {
                 if (String.isBlank(acc.Description)) {
