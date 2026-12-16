@@ -5,7 +5,7 @@
     <label>Parent</label>
     <referenceTo>Menu__c</referenceTo>
     <relationshipLabel>Menu</relationshipLabel>
-    <relationshipName>Child</relationshipName>
+    <relationshipName>Menu</relationshipName>
     <required>false</required>
     <trackTrending>false</trackTrending>
     <type>Lookup</type>
