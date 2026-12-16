@@ -3,9 +3,9 @@
     <fullName>Parent__c</fullName>
     <deleteConstraint>SetNull</deleteConstraint>
     <label>Parent</label>
-    <referenceTo>MenuItem__c</referenceTo>
+    <referenceTo>Menu__c</referenceTo>
     <relationshipLabel>Menu</relationshipLabel>
-    <relationshipName>Menu</relationshipName>
+    <relationshipName>Child</relationshipName>
     <required>false</required>
     <trackTrending>false</trackTrending>
     <type>Lookup</type>
