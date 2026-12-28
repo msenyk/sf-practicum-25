@@ -1,0 +1,7 @@
+<template>
+    <template lwc:if={menuItems.data}>
+        <template for:each={menuItems.data.records} for:item="item">
+            <lightning-button key={item.id} label={item.fields.Name.value}></lightning-button>
+        </template>
+    </template>
+</template>
