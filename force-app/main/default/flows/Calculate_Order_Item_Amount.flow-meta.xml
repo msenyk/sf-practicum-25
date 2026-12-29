@@ -14,12 +14,25 @@
                 <elementReference>AmountFormula</elementReference>
             </value>
         </assignmentItems>
+        <assignmentItems>
+            <assignToReference>$Record.Price__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>PriceFormula</elementReference>
+            </value>
+        </assignmentItems>
     </assignments>
     <environments>Default</environments>
     <formulas>
         <name>AmountFormula</name>
         <dataType>Currency</dataType>
-        <expression>{!$Record.Quantity__c} * {!$Record.MenuItem__r.Price__c}</expression>
+        <expression>{!$Record.Quantity__c} * BLANKVALUE({!$Record.Price__c}, {!$Record.MenuItem__r.Price__c})</expression>
+        <scale>2</scale>
+    </formulas>
+    <formulas>
+        <name>PriceFormula</name>
+        <dataType>Currency</dataType>
+        <expression>BLANKVALUE({!$Record.Price__c}, {!$Record.MenuItem__r.Price__c})</expression>
         <scale>2</scale>
     </formulas>
     <interviewLabel>Calculate Order Item Amount {!$Flow.CurrentDateTime}</interviewLabel>
