@@ -1,0 +1,28 @@
+<template>
+    <lightning-card>
+        <div class="slds-p-horizontal_medium slds-p-bottom_small">
+            <template for:each={breadcrumbs} for:item="crumb">
+                <span key={crumb.key}>
+                    <template lwc:if={crumb.isCurrent}>
+                        <b>{crumb.name}</b>
+                    </template>
+                    <template lwc:else>
+                        <a href="#" data-index={crumb.index} onclick={handleCrumbClick}>{crumb.name}</a>
+                        <span> / </span>
+                    </template>
+                </span>
+            </template>
+        </div>
+        <div class="menu-grid slds-p-horizontal_medium">
+            <template for:each={menus} for:item="menu">
+                <button key={menu.Id} class="menu-box" data-id={menu.Id} data-name={menu.Name}
+                    onclick={handleMenuClick}>
+                    {menu.Name}
+                </button>
+            </template>
+        </div>
+        <template lwc:if={isEmpty}>
+            <p class="slds-p-horizontal_medium">Немає вкладених розділів</p>
+        </template>
+    </lightning-card>
+</template>
