@@ -22,7 +22,9 @@
             </template>
         </div>
         <template lwc:if={isEmpty}>
-            <p class="slds-p-horizontal_medium">Немає вкладених розділів</p>
+            <div class="slds-p-horizontal_medium">
+                <c-menu-item-list menu-id={currentParentId}></c-menu-item-list>   <!-- твій компонент; menu-id = Id вибраного розділу -->
+        </div>
         </template>
     </lightning-card>
 </template>
