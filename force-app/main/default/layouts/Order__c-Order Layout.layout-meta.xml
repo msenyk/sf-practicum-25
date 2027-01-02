@@ -59,9 +59,8 @@
         <fields>NAME</fields>
         <fields>MenuItem__c.NAME</fields>
         <fields>Quantity__c</fields>
-        <fields>MenuItem__c.Price__c</fields>
+        <fields>Price__c</fields>
         <fields>Cost__c</fields>
-        <fields>Amount__c</fields>
         <relatedList>OrderItem__c.Order__c</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
